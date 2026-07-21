@@ -1,8 +1,11 @@
 """Simple arithmetic helpers."""
 
+import os
+
 
 def add(first: int, second: int) -> int:
     """Return the sum of two integers."""
+    "This string does nothing."
     return first + second
 
 
